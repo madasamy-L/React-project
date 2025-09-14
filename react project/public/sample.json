@@ -1,0 +1,514 @@
+[
+    {
+        "id": 1,
+        "name": "Audi",
+        "model": "A4",
+        "year": 2018,
+        "image": [
+            "https://media.zigcdn.com/media/model/2022/Sep/audi_a4_2022_600x400.jpg",
+            "https://media.zigcdn.com/media/model/2025/Apr/model-extimg-398581967_600x400.jpg",
+            "https://media.zigcdn.com/media/model/2025/Apr/model-extimg-897676062_600x400.jpg"
+        ],
+        "price": 38728,
+        "rating": 3.6,
+        "varient":"petrol"
+    },
+    {
+        "id": 2,
+        "name": "Mazda Mazda3",
+        "model": "Mazda3",
+        "year": 2021,
+        "image": [
+            "https://www.mazdausa.com/siteassets/vehicles/2025/mazda3-sedan/01_vlp/01_design/5050-crossover/2025-mazda-3-hatchback?w=1280","https://www.mazdausa.com/siteassets/vehicles/2025/mazda3-sedan/04_btv/001_trims/34-jellies/select/2025-mazda-3-sedan-2.5-s-select-sport","https://www.mazdausa.com/siteassets/vehicles/2025/mazda3-sedan/01_vlp/05_safety/b_2col-iihs--nhtsa/a_iihs/desktop/2025-m3s_vlp-tout-left.jpg?w=1800%201800w"
+        ],
+        "price": 22493,
+        "rating": 3.3,
+        "varient":"disel"
+    },
+    {
+        "id": 3,
+        "name": "Infiniti Q50",
+        "model": "Q50",
+        "year": 2024,
+        "image": ["https://www.infinitiusa.com/content/dam/Infiniti/US/vehicles/discontinued/q50/pfa/infiniti-q50-luxury-sedan-xl.jpg","https://www.infinitiusa.com/content/dam/Infiniti/US/vehicles/discontinued/q50/carousel/infiniti-q50-red-sport-400.jpg","https://www.infinitiusa.com/content/dam/Infiniti/US/vehicles/discontinued/q50/exterior/infiniti-q50-exterior-design-t.jpg"],
+        "price": 46449,
+        "rating": 4.7,
+        "varient":"ev"
+    },
+    {
+        "id": 4,
+        "name": "Dodge Charger",
+        "model": "Charger",
+        "year": 2023,
+        "image": ["https://www.dodge.com/content/dam/fca-brands/na/dodge/en_us/2024/charger/gallery/desktop/dodge-lb-marketing-launch-gallery-10-v1.jpg.image.1440.jpg","https://www.dodge.com/content/dam/fca-brands/na/dodge/en_us/2024/charger/gallery/desktop/dodge-lb-marketing-launch-gallery-11-v1.jpg.image.1440.jpg","https://www.dodge.com/content/dam/fca-brands/na/dodge/en_us/2024/charger/gallery/desktop/dodge-lb-marketing-launch-gallery-14-v1.jpg.image.1440.jpg"],
+        "price": 59913,
+        "rating": 3.9,
+        "varient":"ev"
+    },
+    {
+        "id": 5,
+        "name": " Mustang",
+        "model": "Mustang",
+        "year": 2017,
+        "image": ["https://www.ford.com/is/image/content/dam/na/ford/en_us/images/mustang/2025/dm/25_Mustang_Dark_Horse_13_v3.tif?croppathe=1_21x9&wid=3840&fmt=webp","https://www.ford.com/is/image/content/dam/na/ford/en_us/images/mustang/2025/dm/Mustang_S5A0507_1b_V1.tif?croppathe=1_16x7&wid=1440&fmt=webp","https://www.ford.com/is/image/content/dam/na/ford/en_us/images/mustang/2025/dm/25_Mustang_Dark_Horse_14.tif?croppathe=16x9&wid=1440&fmt=webp"],
+        "price": 48380,
+        "rating": 4.8,
+        "varient":"petrol"
+    },
+    {
+        "id": 6,
+        "name": "Thar",
+        "model": "Q50",
+        "year": 2019,
+        "image": ["https://stimg.cardekho.com/images/carexteriorimages/630x420/Mahindra/Thar/10746/1744358681783/front-left-side-47.jpg?tr=w-664","https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Thar/10743/1690192572470/front-view-118.jpg","https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Thar/10746/1744358681783/3d-model-163.jpg"],
+        "price": 35996,
+        "rating": 4.7,
+        "varient":"petrol"
+    },
+    {
+        "id": 7,
+        "name": "Ls IS 300exu",
+        "model": "IS 300",
+        "year": 2020,
+        "image": ["https://www.lexusindia.co.in/wp-content/uploads/2024/10/ES-Limited-Edition-2024-desktop.jpg","https://www.lexusindia.co.in/wp-content/uploads/2024/10/lexus-es300h-exterior-gallery-1.jpg","https://www.lexusindia.co.in/wp-content/uploads/2024/10/lexus-es300h-exterior-gallery-2.jpg"],
+        "price": 50574,
+        "rating": 3.4,
+        "varient":"ev"
+    },
+    {
+        "id": 8,
+        "name": "Maruti",
+        "model": "Ertica",
+        "year": 2021,
+        "image":["https://az-ci-afde-prd-arena-01-e7fmh3dxacbgeyh5.z01.azurefd.net/-/media/images/maruti/marutisuzuki/car/car-profile-shots/ertiga_2.png","https://auto.hindustantimes.com/cms-images/marutisuzuki_ertiga/images/exterior_marutisuzuki-ertiga2022_front-left-side_1150x666.jpeg?imwidth=420","https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/maruti-ertiga/colors/silky-silver.webp"],
+        "price": 38523,
+        "rating": 2.6,
+        "varient":"petrol"
+    },
+    {
+        "id": 9,
+        "name": "Audi",
+        "model": "RS Q8",
+        "year": 2015,
+        "image": ["https://stimg.cardekho.com/images/carexteriorimages/630x420/Audi/RS-Q8/12377/1739785986349/front-left-side-47.jpg?tr=w-664","https://stimg.cardekho.com/images/car-images/930x620/Audi/RS-Q8/12377/1739786147893/227_Daytona-Gray-Pearl-Effect_43423e.jpg","https://stimg.cardekho.com/images/car-images/930x620/Audi/RS-Q8/12377/1739786147893/224_Ascari-Blue-Metallic_132b47.jpg"],
+        "price": 31896,
+        "rating": 3.0,
+        "varient":"disel"
+    },
+    {
+        "id": 10,
+        "name": "Benz",
+        "model": "C-Class",
+        "year": 2018,
+        "image": ["https://www.topgear.com/sites/default/files/2021/11/Mercedes_C300D_0000.jpg?w=892&h=502","https://www.topgear.com/sites/default/files/2024/02/Large-40234-C300eSaloon.jpg?w=892&h=502","https://cdn1.leasing.com/izmo/Pix/mercedesbenz/cclass/5/5wagon%20amgline/mercedesbenz_22c220damglinewg5b_lowaggressive.webp?fixar=true&width=498&height=332","https://cdn1.leasing.com/izmo/Pix/mercedesbenz/cclass/5/4sedan%20amgline/mercedesbenz_22c200amglinesd5b_lowaggressive.webp?fixar=true&width=498&height=332"],
+        "price": 36761,
+        "rating": 4.6,
+        "varient":"petrol"
+
+    },
+    {
+        "id": 11,
+        "name": "Volkswagen Jetta",
+        "model": "Jetta",
+        "year": 2023,
+        "image": ["https://imgd.aeplcdn.com/664x374/cw/ec/17725/Volkswagen-Jetta-Right-Front-Three-Quarter-55817.jpg?v=201711021421&q=80","https://imgd.aeplcdn.com/640X480/vimages/202505/3977855_6244_1748071607235.jpeg?q=80","https://images.dealer.com/ddc/vehicles/2025/Volkswagen/Jetta/Sedan/trim_15T_S_09644d/color/Pure%20White-0Q0Q-233%2C234%2C229-640-en_US.jpg"],
+        "price": 28880,
+        "rating": 4.5,
+        "varient":"petrol"
+        
+    },
+    {
+        "id": 12,
+        "name": "Audi",
+        "model": "Q4",
+        "year": 2016,
+        "image": ["https://stimg.cardekho.com/images/carexteriorimages/630x420/Audi/Q3/11363/1708935637129/front-left-side-47.jpg?tr=w-664","https://stimg.cardekho.com/images/car-images/930x620/Audi/Q3/10554/1689744358634/224_navarra-blue-metallic_0b1229.jpg","https://stimg.cardekho.com/images/car-images/930x620/Audi/Q3/10554/1689744358634/223_glacier-white-metallic_b8bec1.jpg"],
+        "price": 55596,
+        "rating": 3.7,
+        "varient":"hybird"
+    },
+    {
+        "id": 13,
+        "name": "Toyota",
+        "model": "Corolla",
+        "year": 2020,
+        "image": ["https://imgd.aeplcdn.com/642x336/cw/ec/26588/Toyota-Corolla-Altis-Exterior-92974.jpg?wm=0&q=80","https://www.toyota.com.sg/showroom/new-models/-/media/ab4016a91bf74602b1bc7f6e9dcaaec9.png","https://cdn.motor1.com/images/mgl/MngK8/s1/4x3/toyota-corolla-2018.webp"],
+        "price": 45490,
+        "rating": 4.9,
+        "varient":"petrol"
+
+    },
+    {
+        "id": 14,
+        "name": "Volvo",
+        "model": "S60",
+        "year": 2022,
+        "image": ["https://imgd.aeplcdn.com/664x374/n/cw/ec/27032/s60-exterior-right-front-three-quarter-3.jpeg?q=800","https://www.wearnesauto.com/wp-content/uploads/2023/02/1169141_1b.jpg","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMIuXvEBBWRvH0UP4t5iufCdFYApAomnZ0cOl1SWQAhnemT-s1WtElsBL_SPDMT7ccY6g&usqp=CAU"],
+        "price": 48310,
+        "rating": 4.5,
+        "varient":"petrol"
+    },
+    {
+        "id": 15,
+        "name": "Subaru Impreza",
+        "model": "Impreza",
+        "year": 2017,
+        "image": ["https://s7d1.scene7.com/is/image/scom/25_IMP_gallery_ext_01?$1400w$","https://s7d1.scene7.com/is/image/scom/25_IMP_gallery_ext_03?$1400w$","https://s7d1.scene7.com/is/image/scom/25_IMP_gallery_ext_05?$1400w$"],
+        "price": 52536,
+        "rating": 4.4,
+        "varient":"disel"
+        
+    },
+    {
+        "id": 16,
+        "name": "Polestar",
+        "model": "Jetta",
+        "year": 2018,
+        "image": ["https://www.usnews.com/object/image/0000018c-d59e-d87c-a9ec-fdbf0f050001/01-2024-polestar-2-angular-front-jmv.JPG?update-time=1704393724983&size=responsiveGallery","https://www.autopediame.com/storage/images/Polestar/2/Polestar%202%202023.jpg","https://cdn.motor1.com/images/mgl/kpWNN/s1/2021-polestar-2-exterior.jpg"],
+        "price": 50527,
+        "rating": 3.8,
+        "varient":"hybird"
+    },
+    {
+        "id": 17,
+        "name": "Hyundai",
+        "model": "Elantra",
+        "year": 2017,
+        "image":["https://www.hyundai.com/content/dam/hyundai/ww/en/images/find-a-car/pip/cars/elantra-cn7/2023/highlights/elantra-highlights-kv-pc.jpg","https://imgd.aeplcdn.com/310x174/n/cw/ec/144681/virtus-exterior-right-front-three-quarter-10.jpeg?isig=0&q=80","https://imgd.aeplcdn.com/664x374/n/cw/ec/121943/verna-facelift-exterior-right-front-three-quarter-100.jpeg?isig=0&q=80"],
+        "price": 50282,
+        "rating": 4.4,
+        "varient":"ev"
+    },
+    {
+        "id": 18,
+        "name": "Ferrari",
+        "model": "Model 3",
+        "year": 2024,
+        "image":["https://preowned.ferrari.com/en-EN?from=GWpost_APPROVED&_gl=1*rgwapo*_ga*NjgzMjkwMDk5LjE3NTE4MDIwOTM.*_ga_JM1HT9B412*czE3NTE4MDIwOTIkbzEkZzEkdDE3NTE4MDIyMjMkajQ1JGwwJGgxNTc4NDQ4MjMy","https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Ferrari_F8_Tributo_Genf_2019_1Y7A5665.jpg/330px-Ferrari_F8_Tributo_Genf_2019_1Y7A5665.jpg","https://cdn.ferrari.com/cms/network/media/img/resize/67e53d79a38fe40021b10b82-landscape2_500x670?width=768&height=820"],
+        "price": 37556,
+        "rating": 3.8,
+        "varient":"petrol"
+    },
+    {
+        "id": 19,
+        "name": "Kia",
+        "model": "2.0",
+        "year": 2023,
+        "image": ["https://www.kia.com/content/dam/kia2/in/en/images/integ/1600x583_seltos.jpg","https://www.kia.com/content/dam/kia2/in/en/images/kia-connect/co-1.jpg","https://www.kia.com/content/dam/kia2/in/en/images/kia-connect/co-2.jpg"],
+        "price": 13000,
+        "rating": 3.5,
+        "varient":"ev"
+    },
+    {
+        "id": 20,
+        "name": "Bmw",
+        "model": "X5",
+        "year": 2024,
+        "image": ["https://www.bmw-kunexclusive-chennai.in/sites/default/files/2023-07/testdrive-side-image.png",
+        "https://www.bmw-kunexclusive-chennai.in/sites/default/files/2023-07/front-large.png","https://imgd.aeplcdn.com/227x128/n/cw/ec/179903/x3-exterior-right-front-three-quarter-7.jpeg?isig=0&q=80","https://imgd.aeplcdn.com/664x374/n/cw/ec/152681/x5-exterior-right-front-three-quarter-5.jpeg?isig=0&q=80"],
+        "price": 51048,
+        "rating": 4.5,
+        "varient":"petrol"
+
+    },
+    {
+        "id": 21,
+        "name": "Tata",
+        "model": "Tata ev",
+        "year": 2024,
+        "image":["https://imgd.aeplcdn.com/600x337/n/fx4vbgb_1838696.jpg?q=80","https://imgd.aeplcdn.com/600x337/n/d23vbgb_1838698.jpg?q=80","https://imgd.aeplcdn.com/600x337/n/de00cgb_1838700.jpg?q=80"],
+        "price":14000,
+        "rating": 4.8,
+        "varient":"petrol"
+    },
+    {
+        "id": 22,
+        "name": "Honda",
+        "model": "Elevate",
+        "year": 2017,
+        "image": ["https://www.hondacarindia.com/_next/image?url=https%3A%2F%2Fwww.hondacarindia.com%2Fweb-data%2Fmodels%2FcarModelImage%2Felevate%2Felevate_orange_desk_new.png&w=1920&q=75","https://www.hondacarindia.com/_next/image?url=https%3A%2F%2Fwww.hondacarindia.com%2Fweb-data%2Fmodels%2FcarModelImage%2Felevate%2Felevate_white_black_desk_new.png&w=1920&q=75","https://www.hondacarindia.com/_next/image?url=https%3A%2F%2Fwww.hondacarindia.com%2Fweb-data%2Fmodels%2FcarModelImage%2Felevate%2Felevate_blue_desk_new.png&w=1920&q=75"],
+        "price": 15000,
+        "rating": 3.2,
+        "varient":"hybird"
+    },
+    {
+        "id": 23,
+        "name": "Toyota",
+        "model": "Hilux",
+        "year": 2022,
+        "image": ["https://static3.toyotabharat.com/images/showroom/hilux/Super-White_Std-1600x671.png","https://static3.toyotabharat.com/images/showroom/hilux/Grey-Metallic-1600x671.png","https://static3.toyotabharat.com/images/showroom/hilux/black-edition-color-1600x671.png"],
+        "price": 38118,
+        "rating": 4.3,
+        "varient":"disel"
+    },
+    {
+        "id": 24,
+        "name": "Mahindira Xuv",
+        "model": "Xuv 700",
+        "year": 2019,
+        "image": ["https://stimg.cardekho.com/images/carexteriorimages/630x420/Mahindra/XUV700/11736/1749631327264/front-left-side-47.jpg?tr=w-664","https://stimg.cardekho.com/images/carexteriorimages/630x420/Mahindra/Scorpio-N/10818/1749626691069/front-left-side-47.jpg?tr=w-664","https://stimg.cardekho.com/images/car-images/360x240/Mahindra/XUV700/11422/1719569943902/223_BlazeEdition_51120e.jpg?imwidth=360&impolicy=resize"],
+        "price": 24117,
+        "rating": 4.8,
+        "varient":"petrol"
+    },
+    {
+        "id": 25,
+        "name": "lamborghini",
+        "model": "A4",
+        "year": 2024,
+        "image":["https://static.vecteezy.com/system/resources/thumbnails/053/733/179/small/every-detail-of-a-sleek-modern-car-captured-in-close-up-photo.jpg","https://images.pexels.com/photos/6462662/pexels-photo-6462662.png?cs=srgb&dl=pexels-broderick-armbrister-1186919-6462662.jpg&fm=jpg","https://www.shutterstock.com/image-photo/lamborghini-aventador-s-sports-car-260nw-2509788631.jpg"],
+        "price": 20219,
+        "rating": 3.6,
+        "varient":"ev"
+    },
+    {
+        "id": 26,
+        "name": "Porsche",
+        "model": "992",
+        "year": 2022,
+        "image": ["https://wallpapers-clan.com/wp-content/uploads/2025/01/porsche-911-turbo-racing-desktop-wallpaper-preview.jpg","https://wallpapercat.com/w/full/f/1/9/180074-2560x1440-desktop-hd-porsche-background-photo.jpg","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO4v9fDg29WQVUlp6TH9blXdlNzWSuUtWs4Z8-4b11yH59hT6fN5QjygQK5x4JCI5_UAg&usqp=CAU"],
+        "price": 31130,
+        "rating": 4.9,
+        "varient":"hybird"
+    },
+    {
+        "id": 27,
+        "name": "Kia",
+        "model": "Forte",
+        "year": 2019,
+        "image": ["https://hips.hearstapps.com/hmg-prod/images/2022-kia-forte-gt-104-1633972551.jpg?crop=0.814xw:0.688xh;0.0401xw,0.127xh&resize=1200:*","https://www.cnet.com/a/img/resize/8384470b11ff04a7f8bb65b50e1d4bcb983d1a29/hub/2020/05/12/067fc8ff-1dca-4d44-a2ce-047f399da91f/img-8207.jpg?auto=webp&width=1920","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs6F6q4-7ffgcVqTk6F2KIcgUGH3mmmy5rTg&s"],
+        "price": 56666,
+        "rating": 3.3,
+        "varient":"ev"
+    },
+    {
+        "id": 28,
+        "name": "Bentaly",
+        "model": "Model 3",
+        "year": 2024,
+        "image": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7BIc5e9MNK_0RLExSpDhkdx-KdD87daGzNg&s","https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Flying-Spur/11205/1750058510734/front-left-side-47.jpg","https://www.thecarexpert.co.uk/wp-content/uploads/2021/01/Flying-Spur-Mulliner-1-1920x960.jpg"],
+        "price": 16804,
+        "rating": 4.8,
+        "varient":"petrol"
+    },
+    {
+        "id": 29,
+        "name": "Toyota",
+        "model": "Corolla",
+        "year": 2015,
+        "image": ["https://hips.hearstapps.com/hmg-prod/images/2025-toyota-gr-corolla-114-6716726ea18f7.jpg?crop=0.842xw:0.632xh;0.120xw,0.278xh&resize=1200:*","https://api.sicar.com.tw/public/uploads/ori/editor/2025/05/20250528114408105512342.jpeg","https://api.sicar.com.tw/public/uploads/ori/editor/2025/05/20250528114426101051655.jpeg"],
+        "price": 35319,
+        "rating": 4.6,
+        "varient":"ev"
+    },
+    {
+        "id": 30,
+        "name": "Lexus",
+        "model": "ls",
+        "year": 2020,
+        "image":["https://tmna.aemassets.toyota.com/is/image/toyota/lexus/images/models/es/2022/styles/Lexus-ES-250-AWD-visualizer-styles-750x471-LEX-ESG-MY22-0026-04.png?wid=750&hei=471&fmt=png-alpha","https://global.toyota/pages/news/images/2020/07/07/1330/001.jpg","https://luxebook.in/wp-content/uploads/2023/12/Lexus-LC-500h-Limited-Edition-1-scaled-e1695882193120-850x560.jpg"],
+        "price": 55557,
+        "rating": 3.8,
+        "varient":"petrol"
+    },
+    {
+        "id": 31,
+        "name": "Land Over",
+        "model": "Jetta",
+        "year": 2024,
+        "image": ["https://stimg.cardekho.com/images/carexteriorimages/630x420/Land-Rover/Defender/12031/Land-Rover-Defender-2.0-l-Petrol-110-X-Dynamic-HSE/1745991566052/front-left-side-47.jpg","https://vehicle-images.dealerinspire.com/976d-18003176/thumbnails/large/SALEJ7EX6S2425658/4ee0f242b08324e134e3a49ef9961ba3.jpg","https://lp-auto-assets.s3.amazonaws.com/23/land-rover/defender/M3/header.jpg"],
+        "price": 39188,
+        "rating": 4.5,
+        "varient":"disel"
+    },
+    {
+        "id": 32,
+        "name": "JEEP",
+        "model": "S34",
+        "year": 2023,
+        "image": ["https://images.unsplash.com/photo-1506015391300-4802dc74de2e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8amVlcHxlbnwwfHwwfHx8MA%3D%3D","https://stimg.cardekho.com/images/carexteriorimages/630x420/Jeep/Wrangler/11675/1714043545186/front-left-side-47.jpg","https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/gallery/Exterior-6-Website_Gallery-Page.jpg.img.1440.jpg"],
+        "price": 44538,
+        "rating": 4.1,
+        "varient":"petrol"
+    },
+    {
+        "id": 33,
+        "name": "Bmw",
+        "model": "3 Series",
+        "year": 2016,
+        "image":["https://img.autocarindia.com/ExtraImages/20250228034707_P90589741_highRes_the_new_bmw_3_series.jpg","https://www.bmw.in/content/dam/bmw/common/all-models/3-series/series-overview/bmw-3er-overview-page-ms-06.jpg,","https://hips.hearstapps.com/hmg-prod/images/2024-bmw-540i-xdrive-128-6671d99eb1faf.jpg?crop=0.620xw:0.522xh;0.255xw,0.256xh&resize=1200:*"],
+        "price": 37191,
+        "rating": 4.5,
+        "varient":"hybird"
+    },
+    {
+        "id": 34,
+        "name": "Jaguvar",
+        "model": "A4",
+        "year": 2015,
+        "image": ["https://www.royaldrive.in/_next/image?url=https%3A%2F%2Froyaldrive-prod.s3.ap-south-1.amazonaws.com%2F236491910_(4).jpg&w=3840&q=75","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJHcKwSv1Gjzkt8Dl7vzZPtePgDIaLurMAXQ&s","https://www.topgearmag.in/uploads/News/Image/news_jaguar_xfjpg1721120410.jpg"],
+        "price": 40027,
+        "rating": 4.0,
+        "varient":"petrol"
+    },
+    {
+        "id": 35,
+        "name": "Bugadi",
+        "model": "S605",
+        "year": 2017,
+        "image": ["https://c.ndtvimg.com/2024-06/gq6f68eo_bugatti-car_625x300_21_June_24.jpeg","https://i.pinimg.com/736x/3e/31/c7/3e31c7c66a6923e768c09680be22c7fb.jpg","https://cdn.bigboytoyz.com/newcar/files/upload/brandmodel/1600152032149-photos.jpg"],
+        "price": 50785,
+        "rating": 4.9,
+        "varient":"disel"
+    },
+    {
+        "id": 36,
+        "name": "Hummer",
+        "model": "HUMMER",
+        "year": 2021,
+        "image": ["https://www.shutterstock.com/image-photo/phoenix-az-usa-may-28-260nw-2468447417.jpg","https://upload.wikimedia.org/wikipedia/commons/4/4b/Hummer_H2_%2852891415542%29_%28cropped%29.jpg","https://media.gettyimages.com/id/458630879/photo/hummer-h2-2008.jpg?s=612x612&w=gi&k=20&c=E7dVpXTw93Jy29_83hR0wj65-2eRMbQxKn99AVtnQyI="],
+        "price": 37256,
+        "rating": 3.0,
+        "varient":"petrol"
+    },
+    {
+        "id": 37,
+        "name": "Nissan Altima",
+        "model": "Altima",
+        "year": 2015,
+        "image": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAQPTDXijvqgVf1vJX11CTOu4XPzgoLiQb5w&s","https://media.ed.edmunds-media.com/nissan/altima/2025/oem/2025_nissan_altima_sedan_25-sv_fq_oem_1_1600.jpg","https://cdn-ds.com/media/sz_67225/Nissan/2025_Nissan_Altima/jelly/nissan-2025-DAQ-tactical-green-SR.png"],
+        "price": 51206,
+        "rating": 3.2,
+        "varient":"ev"
+    },
+    {
+        "id": 38,
+        "name": "Citroen",
+        "model": "citroen",
+        "year": 2018,
+        "image":["https://stimg.cardekho.com/images/carexteriorimages/930x620/Citroen/C3/10946/1749721542364/front-left-side-47.jpg","https://media.zigcdn.com/media/model/2023/Mar/front-1-4-left-855626603_930x620.jpg","https://imgd.aeplcdn.com/272x153/n/cw/ec/103611/c3-exterior-right-front-three-quarter-4.jpeg?isig=0&q=80"],
+        "price": 22633,
+        "rating": 3.5,
+        "varient":"disel"
+    },
+    {
+        "id": 39,
+        "name": "Acura",
+        "model": "A4",
+        "year": 2019,
+        "image": ["https://media.istockphoto.com/id/531797598/photo/modern-car-acura-mdx-on-road-at-sunset.jpg?s=612x612&w=0&k=20&c=c_ksoaP2DnQgsYOfguHCR1VLWcpNNokdAgJ41GWXg0M=","https://www.shutterstock.com/image-photo/novosibirsk-russia-april-01-2024-600nw-2458867445.jpg","https://www.iihs.org/cdn-cgi/image/width=636/api/ratings/model-year-images/2477/"],
+        "price": 23131,
+        "rating": 3.5,
+        "varient":"petrol"
+    },
+    {
+        "id": 40,
+        "name": "Aston Martin",
+        "model": "Asmart",
+        "year": 2017,
+        "image": ["https://autodesignmagazine.com/wp-content/uploads/2025/01/Aston-Martin-Vantage-Roadster_5-1.jpg","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF_9qA1X4QQLx5ypmn891eIcDzQ_uc_p2gzd8CNHICTKjAHxytFdS_uIFH7_CiNOUAAR8&usqp=CAU","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSktAjMqMOo8LvuC4WHVi4EWCyRv1Sp1gPED98-DlJml06DdcJVDfeFDO7zbJCGK9V_V0&usqp=CAU"],
+        "price": 54181,
+        "rating": 3.5,
+        "varient":"petrol"
+    },
+    {
+        "id": 41,
+        "name": "Alfa Romeo",
+        "model": "AlR",
+        "year": 2023,
+        "image": ["https://media.gettyimages.com/id/629957512/photo/alfa-romeo-4c-on-the-street.jpg?s=612x612&w=gi&k=20&c=_02TyWDlBhJJx4VPvA91D79lzSjQoBeGqMgbtUZGvFs=","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaeQ0NRU0h634ud1BuiANkNOVgwPBenNnGT1obytWras-j3dwybpnO-5W7pU45PScWcJg&usqp=CAU","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvYJ9f_w_oW-pJdtjpc57UxgZm9odNLaG5nnG_K0U65992xAHtXXY4tWLA8omo8lnmTi4&usqp=CAU"],
+        "price": 46931,
+        "rating":2.8,
+        "varient":"disel"
+    },
+    {
+        "id": 42,
+        "name": "Bmw",
+        "model": "Model 3",
+        "year": 2019,
+        "image":["https://www.shutterstock.com/image-photo/novosibirsk-russia-april-25-2023-260nw-2313792979.jpg","https://images.hgmsites.net/med/2022-gmc-yukon-4wd-4-door-denali-angular-front-exterior-view_100861734_m.jpg","https://www.coughlinnewarkgm.com/blogs/4272/wp-content/uploads/2022/05/2021_gmc_yukon_4dr-suv_denali_fq_oem_10_1280.jpg"],
+        "price": 52841,
+        "rating": 3.8,
+        "varient":"disel"
+    },
+    {
+        "id": 43,
+        "name": "Dodge",
+        "model": "Elantra",
+        "year": 2015,
+        "image":["https://media.istockphoto.com/id/519217666/photo/dodge-challenger-hellcat.jpg?s=612x612&w=0&k=20&c=VgZfLav_bIr-B3b4RoNKv88MjaIYM2adCDQK6Os3fFg=","https://images.unsplash.com/photo-1609386462833-6b0d46b2fce0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZG9kZ2UlMjBjaGFsbGVuZ2VyfGVufDB8fDB8fHww","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQME2T-_lTaIbGcyfE5gAVb-TS_y8XvrBrgATFhNSppC2g44Kqg5IFp0w607rzYIq4DhhA&usqp=CAU"],
+        "price": 57172,
+        "rating": 4.3,
+        "varient":"petrol"
+    },
+    {
+        "id": 44,
+        "name": "Skoda",
+        "model": "variant",
+        "year": 2020,
+        "image":["https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Kushaq/11795/1741783334851/front-left-side-47.jpg","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSSjmJdifxiA-HvWd1lb-I8nUnow_gBJMwW3J0NJp1BJNdbt0xHpjr44VEZSGd6cTddiw&usqp=CAU","https://img.gaadicdn.com/images/car-images/large/Skoda/Kushaq/8676/1725278805372/226_Tornado-Red_e00f22.jpg"],
+        "price": 28519,
+        "rating": 2.5,
+        "varient":"disel"
+    },
+    {
+        "id": 45,
+        "name": " Mustang",
+        "model": "Mustang",
+        "year": 2021,
+        "image":["https://media.istockphoto.com/id/2151906751/photo/dacia-sandero-stepway.jpg?s=612x612&w=0&k=20&c=tZGaTBYTdgkHqrCsvHQ1-TFXoR3j243gHrh5R5ToPh4=","https://www.cardivision.com/sites/default/files/image-gallery/Dacia-Sandero-Stepway-Extreme-2023-08.webp","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFljiZb3X8etVyieIGtHWW7Fvia3Pp-vVIxAjxsKV2gnq3JKUNnyZXr9-_ZMhXjZ0VQGg&usqp=CAU"],
+        "price": 34074,
+        "rating": 4.5,
+        "varient":"disel"
+    },
+    {
+        "id": 46,
+        "name": "Susiki",
+        "model": "Baleno",
+        "year": 2015,
+        "image":["https://auto.hindustantimes.com/cms-images/marutisuzuki_baleno/images/exterior_marutisuzuki-baleno-facelift_front-right-view_1150x648.jpeg?imwidth=420","https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Baleno/10497/1697697558001/front-left-side-47.jpg","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4tduVdMYT4LddYO3FB1EEMdPRIkpSx-20frqm8qUy6Z3g6pAPircSnAivO1k8aAO6o3M&usqp=CAU"],
+        "price": 39141,
+        "rating": 3.1,
+        "varient":"petrol"
+    },
+    {
+        "id": 47,
+        "name": "Pontiac",
+        "model": "Elantra",
+        "year": 2017,
+        "image": ["https://media.istockphoto.com/id/1440982420/photo/pontiac-gto-car-at-new-westminster-british-columbia-canada.jpg?s=612x612&w=0&k=20&c=FBLWbPXgEkK-X95CKTlPWYQrEZycNSoSHjCFkTj1UOk=","https://www.drivingline.com/s3/drivingline.prd/media/726531/pontiac-gto-09.jpg?quality=70&mode=pad&copymetadata=true&w=800","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWxrqq6afMmrj7Pd6V8SliVILXWDP6Y9UaiB7hn1dfL38avZqReNP5gsDlD7pD_4mGyRI&usqp=CAU"],
+        "price": 40005,
+        "rating": 4.5,
+        "varient":"petrol"
+    },
+    {
+        "id": 48,
+        "name": "Pagani",
+        "model": "Altima",
+        "year": 2016,
+        "image": ["https://hips.hearstapps.com/hmg-prod/images/pagani-huayra-bc-roadster-121-1564501509.jpg?crop=0.752xw:0.613xh;0.136xw,0.259xh&resize=1200:*","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW2lxQ8vleoalu3V4E9--SBgWfdmejeYYJvq6hmnISQlAeL9HLO54obfIfWRIlrNhKp0w&usqp=CAU","https://exclusivecarregistry.com/render-images?imgid=781405"],
+        "price": 58108,
+        "rating": 1.1,
+        "varient":"petrol"
+    },
+    {
+        "id": 49,
+        "name": "Genises",
+        "model": "Civic",
+        "year": 2024,
+        "image":["https://www.kedglobal.com/data/ked/image/2022/08/26/ked202208260037.jpg","https://cloudfront-us-east-1.images.arcpublishing.com/crain/FL2ASDS5VVF53AFNYUC7RXQ2DA.jpg","https://images.wsj.net/im-946478?width=1280&size=1"],
+        "price": 23684,
+        "rating": 1.9,
+        "varient":"ev"
+    },
+    {
+        "id": 50,
+        "name": "Honda Civic",
+        "model": "Civic",
+        "year": 2023,
+        "image": ["https://imgd.aeplcdn.com/664x374/n/cw/ec/27074/civic-exterior-right-front-three-quarter-148155.jpeg?q=80","https://5.imimg.com/data5/AA/UB/GU/GLADMIN-31549807/civic-500x500-500x500.png","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8QED14Knn8R8K0x4ZJj5fnCuttJXSpsOgaA&s"],
+        "price": 29151,
+        "rating": 1.5,
+        "varient":"petrol"
+    }
+]
